@@ -1,5 +1,48 @@
 [
   {
+    "title": "Rockford's Best Halloween Snack Deal Is Happening Today",
+    "url": "https://www.google.com/goto?url=CAESdQHrOzAVewhj759TPr0_mkB8uXSLnUlcDJNrfXjGJ3tFWyIEci7NJZHOaZRW9WwzeCJU7vG79I-_odNdJHXgotyb2kcEMevrWbgSV-o-8SedgrsItyTkySzdEBBo2JbZiSoBQcJh7gy9HaicK6PbW6IVIqVSlw",
+    "snippet": "Need Halloween party snacks? Rockford's Mrs. Fisher's is offering a delicious deal on its famous hot potato chips today.",
+    "published_at": "2026-10-30T18:00:05Z",
+    "source": "Q98.5",
+    "score": 9,
+    "reason": "The article is directly about a deal on potato chips, which falls under the highest relevance category.",
+    "image_url": "https://townsquare.media/site/723/files/2022/11/attachment-mrs-fishers-cheap.jpeg?w=1200&q=75&format=natural",
+    "category": "oddities"
+  },
+  {
+    "title": "PepsiCo launches holiday-inspired Lay’s - Food Business News",
+    "url": "https://www.foodbusinessnews.net/articles/31274-pepsico-launches-holiday-inspired-lays",
+    "snippet": "",
+    "published_at": "2026-10-30T13:00:28Z",
+    "source": "Food Business News",
+    "score": 10,
+    "reason": "The article is directly about new product launches from Lay's, a major potato chip brand.",
+    "image_url": "https://www.foodbusinessnews.net/ext/resources/2026/10/30/lays-thanksgiving.jpg?height=635&t=1793367537&width=1200",
+    "category": "new_flavors"
+  },
+  {
+    "title": "Freeze-Dried Chips Made from Discarded Prawns Win the Taste Test",
+    "url": "https://www.google.com/goto?url=CAESlAEB6zswFY6VFIkXmz3Ete7t7WDkS8RTcpUdIrsdn_hND4k33eqcF4yVqbIGasG3119yMgu-PUgQf3FUhJxtbu26khhz1IyPAuRoGLqdbyCU38x0n4GJ4K-URxqsGhnGNsZhu0ELtlSM8pAvZEY5qR_WEGKXrh7L0ctNlVC5flXzv6qzye6e0M59nBB-X3LMKH71nOzs",
+    "snippet": "A study in Discover Food found that freeze-dried prawn chips made with rice flour and mashed potato from 56% discarded prawn meat earned the...",
+    "published_at": "2026-10-30T08:22:48Z",
+    "source": "Bioengineer.org",
+    "score": 7,
+    "reason": "The article is about a new type of snack chip (prawn chips), which falls into the category of closely related snack foods that are themselves a kind of chip/crisp.",
+    "image_url": "https://bioengineer.org/wp-content/uploads/2026/10/stackrss-featured-24647.png",
+    "category": "reviews"
+  },
+  {
+    "title": "Lay’s, Goldfish Among 14 Snacks Consumer Reports Flagged for Contaminants - Eat This Not That",
+    "url": "https://www.eatthis.com/snacks-with-contaminants-consumer-reports/",
+    "snippet": "",
+    "published_at": "2026-10-29T09:46:33Z",
+    "source": "Eat This Not That",
+    "score": 9,
+    "reason": "The article reports on brand news/recalls involving Lay's, which is a major potato chip brand.",
+    "category": "recalls_safety"
+  },
+  {
     "title": "What's the healthiest packet of crisps? Why Walker's can keep you trim - Daily Mail",
     "url": "https://www.dailymail.com/health/article-16241891/which-crisp-healthiest-walkers-kettle-chips-popped.html",
     "snippet": "",
@@ -473,6 +516,17 @@
     "category": "oddities"
   },
   {
+    "title": "We Tried Them & Wrap City Potato Chips Are The Pantry Staple You Need ASAP",
+    "url": "https://www.google.com/goto?url=CAESoAEB6zswFe16xtSMYidlpsbbjSKDOcWSqQjI_TgxffnUeWdbScuuwwskCw76iKOCXy79yZ8b1CDQPEC_SNiTHe7KrJt1GuVPqM2aAR56tC-oNWfKUkmx50e7HNmeBWYxJW8CA3nC636Pad65aKrkAhMGH4_wtlg8XyZ0yMMF1ZobgnWp5m9xCCYl2rAuaORpypDleUyAsM8VEOKts2wc_pwV",
+    "snippet": "Wrap City's version of salt and vinegar are the epitome of balanced and bold. The saltiness never overwhelms your mouth, but it's just enough to...",
+    "published_at": "2026-10-16T09:11:51Z",
+    "source": "Sporked",
+    "score": 10,
+    "reason": "The article is a direct review of a specific potato chip brand, falling squarely into the highest relevance category.",
+    "image_url": "https://sporked.com/wp-content/uploads/2026/10/wrap-city-potato-chips.jpg",
+    "category": "reviews"
+  },
+  {
     "title": "Cap City’s fan-favorite blue cheese potato chips earns Ohio spotlight in new cookbook",
     "url": "https://myfox28columbus.com/good-day-columbus/cap-citys-fan-favorite-blue-cheese-potato-chips-earns-ohio-spotlight-in-new-cookbook",
     "snippet": "Cap City is excited to have its original Blue Cheese Potato Chips featured as Ohio's dish in Alex P. Taylor's Totally Nachrageous cookbook!",
@@ -939,6 +993,17 @@
     "reason": "The article is about news regarding PepsiCo Foods (the owner of Lay's), which falls under snack industry business specifically about chip brands/makers.",
     "image_url": "https://s.yimg.com/lo/mysterio/api/b5cb08ecf901172f85b449e5ffef395100aca05b808dba0768f4f2b06fa6c85f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fall_recipes_969%2F26fd5c12970e3ef97bf73c7a6982627f.jpg",
     "category": "business"
+  },
+  {
+    "title": "Potato chip chocolate crackles",
+    "url": "https://www.google.com/goto?url=CAESpwEB6zswFaF1thbBkqoX4SpuPBLQinbPyHQ3L4nzPzlySv2lze7_mjs9rhkoKIbjd5vQuYbTyWtBOSVcfCBoKSaS4W7FpVL5eoC9cJ1CtyjjT-f4Uc9V4itTUf70fUIwOqS_wr1KtpvRl5wHhT8iyhjmC69qPvB_mJau01USRuJt3lnBfFaSfA9yDuALYzOfovbmKGVZo7p7zTFNcUURly7tNSgzBPVGJQ",
+    "snippet": "Potato chip chocolate crackles. Take classic chocolate crackles to the next level with crunchy salted potato chips and two types of chocolate.",
+    "published_at": "2026-09-30T09:12:11Z",
+    "source": "News.com.au",
+    "score": 9,
+    "reason": "The article is directly about a food product/recipe featuring potato chips as a primary ingredient, which falls into the highest relevance category for a chip-focused website.",
+    "image_url": "https://content.api.news/v3/images/bin/ac1f966689f2e95e75f013dfa2f49707",
+    "category": "oddities"
   },
   {
     "title": "New fall snacks lineup: Apple Spice Pretzel Crisps and Cranberry Orange Chessmen",
