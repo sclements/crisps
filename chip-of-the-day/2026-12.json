@@ -9,5 +9,13 @@
     "event_url": "https://en.wikipedia.org/wiki/Harissa",
     "image_url": "https://m.media-amazon.com/images/I/81CyFfYUCKL._AC_UF894,1000_QL80_.jpg",
     "item_name": "Harissa"
+  },
+  {
+    "date": "2026-12-02",
+    "description": "December is Buckwheat Month, the Whole Grains Council's Grain of the Month, so today's pick is Buckwheat.",
+    "event_name": "Buckwheat Month, the Whole Grains Council's Grain of the Month (United States)",
+    "event_url": "https://wholegrainscouncil.org/whole-grains-101/grain-of-the-month-calendar",
+    "image_url": "https://images.openfoodfacts.org/images/products/560/049/952/5876/front_en.3.400.jpg",
+    "item_name": "Buckwheat"
   }
 ]

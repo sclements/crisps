@@ -1,5 +1,35 @@
 [
   {
+    "title": "Reading the Economy on the Street No. 196: Have Potato Chip Bags Gone Back to Normal?",
+    "url": "https://note.com/holy_arnica7680/n/n50d2a3c25844?hl=en",
+    "snippet": "Wait, is the bag back to normal?It might be a little late to bring this up, but I was in the snack aisle at the supermarket.Picking up my usual potato chips, a thought suddenly crossed my ...",
+    "published_at": "2026-11-29T22:30:00Z",
+    "score": 9,
+    "reason": "The title and snippet directly address potato chip packaging and trends, making it highly relevant to a specialized snack website.",
+    "image_url": "https://assets.st-note.com/production/uploads/images/338988394/rectangle_large_type_2_87ee85ddd4b2b9123ee9ab8c87ca09b3.png?fit=bounds&quality=85&width=1280",
+    "category": "business"
+  },
+  {
+    "title": "Move Over, Doritos: This Cheesy Tortilla Chip Is Our New Fave",
+    "url": "https://ca.news.yahoo.com/move-over-doritos-cheesy-tortilla-140000543.html",
+    "snippet": "",
+    "published_at": "2026-11-29T14:08:02Z",
+    "source": "Yahoo News Canada",
+    "score": 8,
+    "reason": "The article is about a tortilla chip, which falls under the 'closely related snack foods' category (7-8) and mentions a major brand (Doritos).",
+    "image_url": "https://s.yimg.com/lo/mysterio/api/c0c8d29e7580322efe331c3e9f7c898fae9410d9a0287004dfe9323248965cc6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fall_recipes_969%2F408a57cf8e8b8efec314bdb5fdba1ebb.jpg",
+    "category": "reviews"
+  },
+  {
+    "title": "AJ Myers tries Middleswarth bar-b-q chips for the first time",
+    "url": "https://www.msn.com/en-us/food-and-drink/recipes/aj-myers-tries-middleswarth-bar-b-q-chips-for-the-first-time/vi-AA2iuLXp",
+    "snippet": "In light of the 11th Annual Northeast Snacks Middleswarth Potato Chip Eating Contest, AJ thought it was time to give the chips a try.",
+    "published_at": "2026-11-29T13:56:17Z",
+    "score": 9,
+    "reason": "The article is a review/tasting of a specific brand of potato chips, which falls directly into the top-tier relevance category.",
+    "category": "reviews"
+  },
+  {
     "title": "25 people compete in Luzerne County Potato chip-eating contest",
     "url": "https://www.wnep.com/article/news/local/luzerne-county/25-people-compete-in-luzerne-county-potato-chip-eating-contest/523-06dcb808-af6c-4217-8e30-1a02d197073e",
     "snippet": "",
@@ -1028,6 +1058,15 @@
     "reason": "The article is a product review of sweet potato chips, which falls directly into the top tier for relevance to a chip-focused website.",
     "image_url": "https://sporked.com/wp-content/uploads/2026/08/aldi-clancys-sweet-potato-chip.jpg",
     "category": "reviews"
+  },
+  {
+    "title": "Lay's rolls out new chip flavors for the holidays",
+    "url": "https://www.msn.com/en-us/video/other/lays-rolls-out-new-chip-flavors-for-the-holidays/vi-AA2fFeDL",
+    "snippet": "Lay's rolls out new chip flavors for the holidays. Trump apologizes to reporter after realizing what outlet she’s from Selena Gomez warns fans after vaping habit leaves her with permanent consequence ...",
+    "published_at": "2026-10-19T17:00:00Z",
+    "score": 10,
+    "reason": "The article is directly about new chip flavors from Lay's, which falls into the highest relevance category for a potato chip news website.",
+    "category": "new_flavors"
   },
   {
     "title": "The great potato chip bracket: Classic vs. kettle cooked",
