@@ -149,7 +149,13 @@
 
                     <!-- News Grid -->
                     <div id="inline-news" class="hidden">
-                        <h2 class="text-2xl font-display font-bold text-gray-800 mb-6 locale-news-heading">Latest Chip News</h2>
+                        <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2 mb-6">
+                            <h2 class="text-2xl font-display font-bold text-gray-800 locale-news-heading">Latest Chip News</h2>
+                            <label class="inline-flex items-center gap-2 text-sm text-gray-500 cursor-pointer select-none">
+                                <input id="show-recalls" type="checkbox" class="accent-orange-500">
+                                Show recalls
+                            </label>
+                        </div>
                         <div id="inline-news-articles" class="bento-container">
                             <p class="text-gray-500">Loading news...</p>
                         </div>
@@ -408,6 +414,66 @@
             return `${date.getFullYear()}-${String(date.getMonth() + 1).padStart(2, '0')}`;
         }
 
+        // Display labels for the 6 canonical category slugs the manager
+        // pipeline writes to article.category. Slugs are defined in
+        // manager/domains/{name}/prompts/news_categorize.txt and content/news/categorize.rs.
+        const CATEGORY_LABELS = {
+            new_flavors:    'New Flavors',
+            reviews:        'Reviews',
+            recalls_safety: 'Recall',
+            business:       'Business',
+            health:         'Health',
+            oddities:       'Curiosities',
+        };
+
+        // Fallback used only for legacy articles that pre-date the categorizer.
+        // Each branch returns a [slug, label] pair so the caller can both
+        // render the right text AND apply the right .cat-* color class.
+        // The catch-all is `unknown` rather than `oddities` — defaulting
+        // unmatched articles into a real category is misleading.
+        const guessLegacyCategory = (article) => {
+            const text = (article.title + ' ' + (article.snippet || '')).toLowerCase();
+            if (/\brecall|allergen|contamin|undeclared|fda warning\b/.test(text)) return ['recalls_safety', 'Recall'];
+            if (/\b(review|ranking|best of|taste test|tried|verdict)\b/.test(text)) return ['reviews', 'Reviews'];
+            if (/\b(protein|nutrition|better[- ]for[- ]you|plant[- ]based|reformulat|artificial flavor|allergen[- ]free)\b/.test(text)) return ['health', 'Health'];
+            if (/\b(earnings|revenue|sales|market share|plant (?:opening|closing)|acquisition|discontinu|pricing|expand)\b/.test(text)) return ['business', 'Business'];
+            if (/\b(launch|new flavor|new flavour|introduces|unveils|debuts|limited[- ]edition|seasonal|brings back)\b/.test(text)) return ['new_flavors', 'New Flavors'];
+            if (/\b(viral|tiktok|weird|bizarre|strange|surprising|trick|hack|crossover|stunt|art|sculpt)\b/.test(text)) return ['oddities', 'Curiosities'];
+            return ['unknown', 'News'];
+        };
+
+        const getCategory = (article) => {
+            const slug = article.category;
+            if (slug && CATEGORY_LABELS[slug]) return CATEGORY_LABELS[slug];
+            return guessLegacyCategory(article)[1];
+        };
+
+        // CSS class suffix for color-coding category tags. Keep in sync with
+        // the .cat-* rules in styles.css.
+        const getCategorySlug = (article) => {
+            if (article.category && CATEGORY_LABELS[article.category]) return article.category;
+            return guessLegacyCategory(article)[0];
+        };
+
+        // Recall and safety stories are kept in the news files but hidden
+        // unless the reader turns them on ("Show recalls" by the heading).
+        // The choice is remembered per browser; without storage it is off.
+        const HIDDEN_BY_DEFAULT = new Set(['recalls_safety']);
+        let showHiddenCategories = false;
+        try { showHiddenCategories = localStorage.getItem('crisps.showRecalls') === '1'; } catch (e) {}
+        const visibleNews = (articles) => showHiddenCategories
+            ? articles
+            : articles.filter(a => !HIDDEN_BY_DEFAULT.has(getCategorySlug(a)));
+
+        async function setShowRecalls(on) {
+            showHiddenCategories = on;
+            try { localStorage.setItem('crisps.showRecalls', on ? '1' : '0'); } catch (e) {}
+            allNewsLoaded = false;
+            document.getElementById('news-end').classList.add('hidden');
+            await loadNews();
+            initBentoGrid();
+        }
+
         // --- NEWS SECTION ---
         // State for infinite scroll
         let newsArchive = [];
@@ -445,8 +511,8 @@
                     return;
                 }
                 
-                // Sort by date (newest first)
-                allNews = sortNewsByDate(allNews);
+                // Sort by date (newest first), hidden categories left out
+                allNews = sortNewsByDate(visibleNews(allNews));
                 
                 // Set up archive for infinite scroll (older news)
                 const recentCount = Math.min(NEWS_PAGE_SIZE, allNews.length);
@@ -486,7 +552,7 @@
                 }
                 
                 // Filter out already displayed articles and sort by date
-                const filteredArchive = sortNewsByDate(olderNews);
+                const filteredArchive = sortNewsByDate(visibleNews(olderNews));
                 newsArchive.push(...filteredArchive);
             } catch (err) {
                 console.log('Extended news archive not available:', err.message);
@@ -561,47 +627,6 @@
                 return date.toLocaleDateString('en-US', options);
             };
             
-            // Display labels for the 6 canonical category slugs the manager
-            // pipeline writes to article.category. Slugs are defined in
-            // manager/domains/{name}/prompts/news_categorize.txt and content/news/categorize.rs.
-            const CATEGORY_LABELS = {
-                new_flavors:    'New Flavors',
-                reviews:        'Reviews',
-                recalls_safety: 'Recall',
-                business:       'Business',
-                health:         'Health',
-                oddities:       'Curiosities',
-            };
-
-            // Fallback used only for legacy articles that pre-date the categorizer.
-            // Each branch returns a [slug, label] pair so the caller can both
-            // render the right text AND apply the right .cat-* color class.
-            // The catch-all is `unknown` rather than `oddities` — defaulting
-            // unmatched articles into a real category is misleading.
-            const guessLegacyCategory = (article) => {
-                const text = (article.title + ' ' + (article.snippet || '')).toLowerCase();
-                if (/\brecall|allergen|contamin|undeclared|fda warning\b/.test(text)) return ['recalls_safety', 'Recall'];
-                if (/\b(review|ranking|best of|taste test|tried|verdict)\b/.test(text)) return ['reviews', 'Reviews'];
-                if (/\b(protein|nutrition|better[- ]for[- ]you|plant[- ]based|reformulat|artificial flavor|allergen[- ]free)\b/.test(text)) return ['health', 'Health'];
-                if (/\b(earnings|revenue|sales|market share|plant (?:opening|closing)|acquisition|discontinu|pricing|expand)\b/.test(text)) return ['business', 'Business'];
-                if (/\b(launch|new flavor|new flavour|introduces|unveils|debuts|limited[- ]edition|seasonal|brings back)\b/.test(text)) return ['new_flavors', 'New Flavors'];
-                if (/\b(viral|tiktok|weird|bizarre|strange|surprising|trick|hack|crossover|stunt|art|sculpt)\b/.test(text)) return ['oddities', 'Curiosities'];
-                return ['unknown', 'News'];
-            };
-
-            const getCategory = (article) => {
-                const slug = article.category;
-                if (slug && CATEGORY_LABELS[slug]) return CATEGORY_LABELS[slug];
-                return guessLegacyCategory(article)[1];
-            };
-
-            // CSS class suffix for color-coding category tags. Keep in sync with
-            // the .cat-* rules in styles.css.
-            const getCategorySlug = (article) => {
-                if (article.category && CATEGORY_LABELS[article.category]) return article.category;
-                return guessLegacyCategory(article)[0];
-            };
-
             // Get complete category tag with date prefix
             const getCategoryTag = (article) => {
                 const datePrefix = getDatePrefix(article.published_at);
@@ -1002,6 +1027,9 @@
 
         window.addEventListener('DOMContentLoaded', async () => {
             applyLocale();
+            const showRecallsBox = document.getElementById('show-recalls');
+            showRecallsBox.checked = showHiddenCategories;
+            showRecallsBox.addEventListener('change', () => setShowRecalls(showRecallsBox.checked));
             await loadNews();
             showView('news');
             initBentoGrid();
