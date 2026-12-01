@@ -149,13 +149,7 @@
 
                     <!-- News Grid -->
                     <div id="inline-news" class="hidden">
-                        <div class="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2 mb-6">
-                            <h2 class="text-2xl font-display font-bold text-gray-800 locale-news-heading">Latest Chip News</h2>
-                            <label class="inline-flex items-center gap-2 text-sm text-gray-500 cursor-pointer select-none">
-                                <input id="show-recalls" type="checkbox" class="accent-orange-500">
-                                Show recalls
-                            </label>
-                        </div>
+                        <h2 class="text-2xl font-display font-bold text-gray-800 mb-6 locale-news-heading">Latest Chip News</h2>
                         <div id="inline-news-articles" class="bento-container">
                             <p class="text-gray-500">Loading news...</p>
                         </div>
@@ -455,24 +449,10 @@
             return guessLegacyCategory(article)[0];
         };
 
-        // Recall and safety stories are kept in the news files but hidden
-        // unless the reader turns them on ("Show recalls" by the heading).
-        // The choice is remembered per browser; without storage it is off.
-        const HIDDEN_BY_DEFAULT = new Set(['recalls_safety']);
-        let showHiddenCategories = false;
-        try { showHiddenCategories = localStorage.getItem('crisps.showRecalls') === '1'; } catch (e) {}
-        const visibleNews = (articles) => showHiddenCategories
-            ? articles
-            : articles.filter(a => !HIDDEN_BY_DEFAULT.has(getCategorySlug(a)));
-
-        async function setShowRecalls(on) {
-            showHiddenCategories = on;
-            try { localStorage.setItem('crisps.showRecalls', on ? '1' : '0'); } catch (e) {}
-            allNewsLoaded = false;
-            document.getElementById('news-end').classList.add('hidden');
-            await loadNews();
-            initBentoGrid();
-        }
+        // Recall and safety stories are kept in the news files but not shown.
+        const HIDDEN_CATEGORIES = new Set(['recalls_safety']);
+        const visibleNews = (articles) =>
+            articles.filter(a => !HIDDEN_CATEGORIES.has(getCategorySlug(a)));
 
         // --- NEWS SECTION ---
         // State for infinite scroll
@@ -1027,9 +1007,6 @@
 
         window.addEventListener('DOMContentLoaded', async () => {
             applyLocale();
-            const showRecallsBox = document.getElementById('show-recalls');
-            showRecallsBox.checked = showHiddenCategories;
-            showRecallsBox.addEventListener('change', () => setShowRecalls(showRecallsBox.checked));
             await loadNews();
             showView('news');
             initBentoGrid();
