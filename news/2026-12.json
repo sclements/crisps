@@ -72,5 +72,16 @@
     "reason": "The title and snippet mention 'crisps' in a food context, which triggers the rule to score 7 or higher. It falls into the category of closely related snack foods.",
     "image_url": "https://s.yimg.com/lo/mysterio/api/8cb0614b845920721d71eb360447903c69a8f533b26e685bbdfc2bc5e42702b7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_daily_meal_185%2Fb39fd4fe00dc67fe18176c03c4f82931.jpg",
     "category": "oddities"
+  },
+  {
+    "title": "Potato chips get a flavor makeover, from yellow cheese to Cheongyang truffle - 헤럴드경제",
+    "url": "https://mbiz.heraldcorp.com/article/10940912",
+    "snippet": "",
+    "published_at": "2026-11-18T03:20:00Z",
+    "source": "헤럴드경제",
+    "score": 10,
+    "reason": "The article is directly about new flavor releases for potato chips, which is the primary subject of the website.",
+    "image_url": "https://wimg.heraldcorp.com/news/cms/2026/11/18/news-p.v1.20261118.2bd2d36e49214f7295e6dc5268b3564d_P1.png",
+    "category": "new_flavors"
   }
 ]
