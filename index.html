@@ -955,7 +955,22 @@
                         : `<div class="w-10 h-10 bg-white/50 rounded-lg flex items-center justify-center">
                                 <span class="text-lg">🥔</span>
                            </div>`;
-                    
+
+                    // The pick's reason: the day it was chosen for, linked to its
+                    // source when that is a real URL (some entries only name where
+                    // the product was found, e.g. "Google Shopping"), then the description.
+                    const eventName = chip.event_name || '';
+                    const eventUrl = /^https?:\/\//.test(chip.event_url || '') ? chip.event_url : '';
+                    const eventHtml = eventName
+                        ? (eventUrl
+                            ? `<a href="${escapeHtml(eventUrl)}" target="_blank" rel="noopener" class="hover:underline">${escapeHtml(eventName)}</a>`
+                            : escapeHtml(eventName))
+                        : '';
+                    const reasonHtml = `
+                        ${eventHtml ? `<p data-testid="history-event" class="text-xs font-semibold ${textColor} opacity-70 mt-1">${eventHtml}</p>` : ''}
+                        ${chip.description ? `<p data-testid="history-description" class="text-sm ${textColor} opacity-80 mt-1 leading-relaxed">${escapeHtml(chip.description)}</p>` : ''}
+                    `;
+
                     html += `
                         <div data-testid="history-card" class="${bgColor} rounded-xl p-4 shadow-sm hover:shadow-md transition-shadow">
                             <div class="flex items-start gap-3">
@@ -969,9 +984,7 @@
                                     <h3 class="font-bold ${textColor}">
                                         <a href="${searchUrl}" target="_blank" class="hover:underline">${chipName}</a>
                                     </h3>
-                                    <!--
-                                    <p class="text-sm ${textColor} opacity-80 mt-1">${chip.description || ''}</p>
-                                    -->
+                                    ${reasonHtml}
                                 </div>
                             </div>
                         </div>
