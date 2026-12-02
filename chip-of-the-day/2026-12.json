@@ -25,5 +25,13 @@
     "event_url": "Google Shopping",
     "image_url": "https://m.media-amazon.com/images/I/51UUrnFaJ9L._AC_UL320_.jpg",
     "item_name": "Dill Chives"
+  },
+  {
+    "date": "2026-12-04",
+    "description": "Today's pick is Pork Rinds, drawn from the culinary traditions of Hawaii.",
+    "event_name": "Culinary traditions (Hawaii)",
+    "event_url": "USDA Cache",
+    "image_url": "https://m.media-amazon.com/images/I/71-lb9I8QAL._AC_UL320_.jpg",
+    "item_name": "Pork Rinds"
   }
 ]

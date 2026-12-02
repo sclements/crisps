@@ -22,6 +22,16 @@
     "category": "business"
   },
   {
+    "title": "Lay's holiday release continues with milk chocolate, Dubai style chips - Elko Daily Free Press",
+    "url": "https://elkodaily.com/life-entertainment/nation-world/food-drink/article_474b8f9a-e0ff-5f14-9af8-dff2af6fbcb9.html",
+    "snippet": "",
+    "published_at": "2026-12-01T11:01:00Z",
+    "source": "Elko Daily Free Press",
+    "score": 10,
+    "reason": "The article is directly about new flavors of Lay's potato chips, which fits the highest relevance category.",
+    "category": "new_flavors"
+  },
+  {
     "title": "The original Dubai-it brand: Indian family takes UAE-made crisps global - The National",
     "url": "https://www.thenationalnews.com/news/uae/2026/12/01/the-original-dubai-it-brand-indian-family-takes-uae-made-crisps-global/",
     "snippet": "",
@@ -51,5 +61,16 @@
     "reason": "The article is about a chip brand and its plantain chips, which falls into the 7-8 category for closely related snack foods that are a kind of chip/crisp.",
     "image_url": "https://theproducenews.com/sites/default/files/2026-11/sol.jpg",
     "category": "business"
+  },
+  {
+    "title": "Toss A Little Texture On Your Cheeseboard With Crunchy Parmesan Crisps",
+    "url": "https://www.msn.com/en-us/news/other/toss-a-little-texture-on-your-cheeseboard-with-crunchy-parmesan-crisps/ar-AA2inXwO",
+    "snippet": "When looking to add some crunch to a charcuterie or cheese board, many people reach for the crackers. But consider parmesan crisps as a flavorful alternative.",
+    "published_at": "2026-11-27T02:26:00Z",
+    "source": "Daily Meal",
+    "score": 7,
+    "reason": "The title and snippet mention 'crisps' in a food context, which triggers the rule to score 7 or higher. It falls into the category of closely related snack foods.",
+    "image_url": "https://s.yimg.com/lo/mysterio/api/8cb0614b845920721d71eb360447903c69a8f533b26e685bbdfc2bc5e42702b7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_daily_meal_185%2Fb39fd4fe00dc67fe18176c03c4f82931.jpg",
+    "category": "oddities"
   }
 ]
