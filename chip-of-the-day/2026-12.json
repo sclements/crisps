@@ -33,5 +33,16 @@
     "event_url": "USDA Cache",
     "image_url": "https://m.media-amazon.com/images/I/71-lb9I8QAL._AC_UL320_.jpg",
     "item_name": "Pork Rinds"
+  },
+  {
+    "audience_countries": [
+      "Israel"
+    ],
+    "date": "2026-12-05",
+    "description": "Today is Hanukkah, a time to eat foods fried in oil to commemorate a miracle. These Olive Oil Herbs chips honor that tradition.",
+    "event_name": "Hanukkah (Israel)",
+    "event_url": "https://en.wikipedia.org/wiki/Hanukkah",
+    "image_url": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSKPrcjPPUt97Ch9J_YOT-qw1YnvdVQzrLOFO8Nw5TnsL8K-Htw2dm-jx2HtxmX0VYwlScTSiXzD2Nd2PdhqoaPGwosvI4zJg3A-0Kztnj9",
+    "item_name": "Olive Oil Herbs"
   }
 ]
