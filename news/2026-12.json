@@ -1,5 +1,58 @@
 [
   {
+    "title": "How this Chicago-flavored potato chip brand became a city staple",
+    "url": "https://www.chicagotribune.com/2026/12/04/local-style-chips-chicago/",
+    "snippet": "From operating out of her garage to catering for Hulu’s “The Bear,” Laura Gardner points to branding and authenticity as the driving factors behind her potato chip business success.",
+    "published_at": "2026-12-04T03:00:00Z",
+    "score": 10,
+    "reason": "The article is directly about the history and success of a potato chip brand, which fits the 9-10 criteria for brand news.",
+    "category": "business"
+  },
+  {
+    "title": "From poolside to happy hour, charcuterie chips might just be the ultimate summer snack - Nine.com.au",
+    "url": "https://www.nine.com.au/lifestyle/food/charcuterie-chips-food-trend-basque-nachos-loaded-crisps-spanish-pintxos-20261204-p61id9.html",
+    "snippet": "charcuterie-chips-food-trend-basque-nachos-loaded-crisps-spanish-pintxos",
+    "published_at": "2026-12-03T21:01:44Z",
+    "source": "Nine.com.au",
+    "score": 7,
+    "reason": "The article discusses a food trend centered around 'charcuterie chips' and 'loaded crisps,' which triggers the rule to score 7+ for mentioning chips/crisps in a food context.",
+    "image_url": "https://static.ffx.io/images/$zoom_0.9834%2C$multiply_2%2C$ratio_1.777778%2C$width_1059%2C$x_2%2C$y_62/t_crop_custom/c_scale%2Cw_1200%2Cq_88%2Cf_auto/4e078407cd4c8f6df039728000b58b3dbba58c6988a0ad15e754cbc8dc3a62ed",
+    "category": "oddities"
+  },
+  {
+    "title": "‘The Body’ Cast Compares Affordable and Premium Potato Chips",
+    "url": "https://www.yahoo.com/lifestyle/videos/body-cast-compares-affordable-premium-163439902.html",
+    "snippet": "Can you spot the difference between everyday potato chips and a pricey gourmet bag? In this Food & Wine video, ‘The Body’ stars Sofia Wylie, Shirley Chen, and Geena Meszaros blind-taste two bowls ...",
+    "published_at": "2026-12-03T16:34:39Z",
+    "source": "Yahoo Life",
+    "score": 9,
+    "reason": "The article is directly about potato chips, specifically a comparative review/tasting of affordable vs. premium varieties.",
+    "image_url": "https://s.yimg.com/lo/mysterio/api/73d4cff05af9c6d429be35fa8600b104461606043f81d7b007f09dacda471add/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvideo.foodandwine.time.com%2Fe8534b04083cf5070a643b3e879c44fc.jpg",
+    "category": "reviews"
+  },
+  {
+    "title": "Move over champagne, crisps are the new dinner party gift",
+    "url": "https://www.msn.com/en-au/food-and-drink/world-cuisines/move-over-champagne-crisps-are-the-new-dinner-party-gift/ar-AA2iN2JF",
+    "snippet": "Move over champagne, crisps are the new dinner party gift - Fallow founders Jack Croft and Will Murray are taking their restaurant-inspired flavours to the snack aisle ...",
+    "published_at": "2026-12-03T09:36:13Z",
+    "source": "msn.com",
+    "score": 9,
+    "reason": "The article is directly about a brand launching new chip flavors into the snack market, which falls under the 9-10 category.",
+    "image_url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2iNkxv.img?w=768&h=514&m=4&q=100",
+    "category": "new_flavors"
+  },
+  {
+    "title": "Rowdy confirms all four of its 80-calorie tortilla chip flavors as it begins its launch - Stack3d",
+    "url": "https://www.stack3d.com/2026/12/rowdy-tortilla-chips-four-flavors/",
+    "snippet": "Rowdy's 80-calorie tortilla chips come in Nacho Cheese, Tangy Ranch, Sweet Spicy Chili, and Chamoy Lime, with an eight-bag Variety Pack.",
+    "published_at": "2026-12-02T21:55:00Z",
+    "source": "Stack3d",
+    "score": 8,
+    "reason": "The article is specifically about the launch of new tortilla chip flavors. According to the rubric, tortilla chips fall into the 7-8 score range, and the presence of 'chip' in the title triggers the automatic 7+ rule.",
+    "image_url": "https://www.stack3d.com/wp-content/uploads/2026/12/rowdy-chips-four-flavors.jpg",
+    "category": "new_flavors"
+  },
+  {
     "title": "We Expected Classic Lay's To Rank Higher, But These Kettle-Cooked Gluten-Free BBQ Chips Stole The Show",
     "url": "https://www.yahoo.com/lifestyle/food-drink/articles/expected-classic-lays-rank-higher-180000725.html",
     "snippet": "Add Yahoo as a preferred source to see more of our stories on Google. Msphotographic/Getty Images You might think that potato chips are inherently gluten-free because they're made out of potatoes.",
