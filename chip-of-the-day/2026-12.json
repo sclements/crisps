@@ -52,5 +52,13 @@
     "event_url": "USDA",
     "image_url": "https://groceries.morrisons.com/images-v3/4b85987b-1398-4173-a0c1-3546047c9d74/6bfaf993-14cb-493f-a861-76cf576d5bfb/300x300.jpg",
     "item_name": "Garlic Aioli Paprika"
+  },
+  {
+    "date": "2026-12-07",
+    "description": "Today's pick is Harissa Red Pepper, drawn from the culinary traditions of Morocco.",
+    "event_name": "Culinary traditions (Morocco)",
+    "event_url": "USDA Cache",
+    "image_url": "https://groceries.morrisons.com/images-v3/4b85987b-1398-4173-a0c1-3546047c9d74/ac02e915-5d7a-49b5-849c-0f0cfd179f19/300x300.jpg",
+    "item_name": "Harissa Red Pepper"
   }
 ]
