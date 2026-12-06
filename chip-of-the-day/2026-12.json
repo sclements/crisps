@@ -60,5 +60,13 @@
     "event_url": "USDA Cache",
     "image_url": "https://groceries.morrisons.com/images-v3/4b85987b-1398-4173-a0c1-3546047c9d74/ac02e915-5d7a-49b5-849c-0f0cfd179f19/300x300.jpg",
     "item_name": "Harissa Red Pepper"
+  },
+  {
+    "date": "2026-12-08",
+    "description": "Today is Taco Tuesday, a day for Tex-Mex dishes. Celebrate with our Zesty Taco chips.",
+    "event_name": "Taco Tuesday",
+    "event_url": "https://en.wikipedia.org/wiki/Taco_Tuesday",
+    "image_url": "https://images.cdn.saveonfoods.com/detail/00062639337230.jpg",
+    "item_name": "Zesty Taco"
   }
 ]
