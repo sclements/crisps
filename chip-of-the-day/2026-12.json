@@ -68,5 +68,13 @@
     "event_url": "https://en.wikipedia.org/wiki/Taco_Tuesday",
     "image_url": "https://images.cdn.saveonfoods.com/detail/00062639337230.jpg",
     "item_name": "Zesty Taco"
+  },
+  {
+    "date": "2026-12-09",
+    "description": "Today's pick is Cod Fillets, drawn from the culinary traditions of Portugal.",
+    "event_name": "Culinary traditions (Portugal)",
+    "event_url": "USDA",
+    "image_url": "https://groceries.morrisons.com/images-v3/4b85987b-1398-4173-a0c1-3546047c9d74/05af9df6-d6c7-414d-9834-7fe24bfae660/300x300.jpg",
+    "item_name": "Cod Fillets"
   }
 ]
