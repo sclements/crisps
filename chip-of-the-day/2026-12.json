@@ -76,5 +76,13 @@
     "event_url": "USDA",
     "image_url": "https://m.media-amazon.com/images/I/51NhHpOx7tL._AC_UL320_.jpg",
     "item_name": "Sweet Chilli Red Pepper"
+  },
+  {
+    "date": "2026-12-10",
+    "description": "Today's pick is Chicken Skin, drawn from the culinary traditions of Singapore.",
+    "event_name": "Culinary traditions (Singapore)",
+    "event_url": "USDA Cache",
+    "image_url": "https://m.media-amazon.com/images/I/71nZamSyp3L._AC_UL320_.jpg",
+    "item_name": "Chicken Skin"
   }
 ]
