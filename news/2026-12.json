@@ -1,5 +1,47 @@
 [
   {
+    "title": "China Falls for Oh! Gamja, Saeukkang Breaks Into the U.S. ... K-Snack Exports Set a New Record - 매일경제",
+    "url": "https://www.mk.co.kr/en/economy/12230011",
+    "snippet": "South Korean snack exports are likely to set a record this year. Overseas sales, once reliant on Choco Pie, have expanded to potato chips, Pepero, Saeukkang and biscuits. Distribution is also moving b..",
+    "published_at": "2026-12-09T07:09:24Z",
+    "source": "매일경제",
+    "score": 8,
+    "reason": "The article discusses snack industry business news specifically highlighting the export success of potato chip brands (Oh! Gamja), which triggers the 7+ score rule.",
+    "image_url": "https://pimg.mk.co.kr/news/cms/202612/10/20261210_01110301000003_L00.jpg",
+    "category": "business"
+  },
+  {
+    "title": "Quest Gets Ahead of New Year’s Fitness Resolutions with New Limited-Edition Snack - Men's Journal",
+    "url": "https://www.mensjournal.com/news/quest-new-limited-edition-protein-chips",
+    "snippet": "",
+    "published_at": "2026-12-09T02:13:00Z",
+    "source": "Men's Journal",
+    "score": 7,
+    "reason": "Quest is a well-known snack brand, and the article discusses a new product release. While the snack type isn't specified, the brand is heavily associated with protein chips, triggering the higher score per the rules.",
+    "category": "new_flavors"
+  },
+  {
+    "title": "Better Made and Achatz team up for potato chip French silk pie - The Detroit News",
+    "url": "https://www.detroitnews.com/story/entertainment/dining/2026/12/08/better-made-and-achatz-team-up-for-potato-chip-french-silk-pie/93142559007/",
+    "snippet": "",
+    "published_at": "2026-12-08T17:53:00Z",
+    "source": "The Detroit News",
+    "score": 9,
+    "reason": "The article is about a brand collaboration between two potato chip companies (Better Made and Achatz) to create a new product utilizing potato chips.",
+    "category": "new_flavors"
+  },
+  {
+    "title": "Hong Kong’s Do Did Dust Food Turns Soy Milk Byproduct into High-Fibre Chips - Green Queen Media",
+    "url": "https://www.greenqueen.com.hk/hong-kong-do-did-dust-food-okara-chips-soy-milk-tofu-food-waste-fibre/",
+    "snippet": "Hong Kong startup Do Did Dust Food has rolled out okara chips, turning the leftover pulp from soy milk production into a high-fibre snack.",
+    "published_at": "2026-12-08T09:00:00Z",
+    "source": "Green Queen Media",
+    "score": 8,
+    "reason": "The article is about a new type of veggie-based chip (okara chips), which falls into the 7-8 category for closely related snack foods.",
+    "image_url": "https://www.greenqueen.com.hk/wp-content/uploads/2026/12/hong-kong-do-did-dust-food-okara-chips-soy-milk-tofu-food-waste-fibre-pulp-social.png",
+    "category": "health"
+  },
+  {
     "title": "This North Dakota Candy Shop Dips Potato Chips, Pickles, and Even Olives in Chocolate - Only In Your State",
     "url": "https://www.onlyinyourstate.com/north-dakota/homemade-candy-shop-nd",
     "snippet": "",
@@ -30,6 +72,17 @@
     "reason": "The article discusses regulatory policy specifically targeting the purchase of potato and corn chips, making it highly relevant to the chip industry.",
     "image_url": "https://img.particlenews.com/img/id/2UtYyq_1HphafG800",
     "category": "business"
+  },
+  {
+    "title": "The Beefy Boys spend six months turning iconic burger into surprising new creation",
+    "url": "https://uk.news.yahoo.com/beefy-boys-spend-six-months-085444842.html",
+    "snippet": "Two of Herefordshire's best-known food brands have joined forces to turn an award-winning burger into a packet of crisps.",
+    "published_at": "2026-12-07T00:53:00Z",
+    "source": "Yahoo News UK",
+    "score": 10,
+    "reason": "The article is directly about the launch of a new flavored crisp product, which falls into the highest relevance category.",
+    "image_url": "https://s.yimg.com/lo/mysterio/api/c39da94c2e2fb26dd76de8bc9570de8f6a48636c046898ea90ecb7ebe2c49e9a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhereford_times_715%2Fa25250bc3cfee6c272c8faddd799c375.jpg_up.jpg",
+    "category": "new_flavors"
   },
   {
     "title": "Potato chip price hikes, the company's announcement doesn't mention yen prices—where did the figure of around 410 yen come from?",
@@ -264,6 +317,17 @@
     "score": 10,
     "reason": "The article is directly about new flavor releases for potato chips, which is the primary subject of the website.",
     "image_url": "https://wimg.heraldcorp.com/news/cms/2026/11/18/news-p.v1.20261118.2bd2d36e49214f7295e6dc5268b3564d_P1.png",
+    "category": "new_flavors"
+  },
+  {
+    "title": "Walkers Gold introduces four new premium flavours - Scottish Grocer & Convenience Retailer",
+    "url": "https://scottishgrocer.co.uk/2026/10/30/walkers-gold-introduces-four-new-premium-flavours/",
+    "snippet": "",
+    "published_at": "2026-10-30T07:00:00Z",
+    "source": "Scottish Grocer & Convenience Retailer",
+    "score": 10,
+    "reason": "The article is directly about new flavors from Walkers, a major potato chip brand, making it highly relevant to a chip news website.",
+    "image_url": "https://scottishgrocer.co.uk/wp-content/uploads/2026/10/Walkers-Gold-banner.jpg",
     "category": "new_flavors"
   },
   {

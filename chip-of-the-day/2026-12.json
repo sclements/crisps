@@ -84,5 +84,16 @@
     "event_url": "USDA Cache",
     "image_url": "https://m.media-amazon.com/images/I/71nZamSyp3L._AC_UL320_.jpg",
     "item_name": "Chicken Skin"
+  },
+  {
+    "audience_countries": [
+      "United States"
+    ],
+    "date": "2026-12-11",
+    "description": "Celebrating the Briscoe Ranch BBQ Cook-Off at the Crossroads, these Smoked Bbq Rib chips capture the smoky, savory essence of a legendary Texas cook-off.",
+    "event_name": "Briscoe Ranch BBQ Cook-Off at the Crossroads (United States (Uvalde, Texas))",
+    "event_url": "https://chamber.uvalde.org/events/details/briscoe-ranch-cookoff-10100",
+    "image_url": "https://images.openfoodfacts.org/images/products/501/005/211/0904/front_en.3.400.jpg",
+    "item_name": "Smoked Bbq Rib"
   }
 ]
