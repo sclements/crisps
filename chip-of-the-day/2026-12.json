@@ -95,5 +95,13 @@
     "event_url": "https://chamber.uvalde.org/events/details/briscoe-ranch-cookoff-10100",
     "image_url": "https://images.openfoodfacts.org/images/products/501/005/211/0904/front_en.3.400.jpg",
     "item_name": "Smoked Bbq Rib"
+  },
+  {
+    "date": "2026-12-12",
+    "description": "Today's pick is Salt Tempura Seaweed, drawn from the culinary traditions of Japan.",
+    "event_name": "Culinary traditions (Japan)",
+    "event_url": "USDA Cache",
+    "image_url": "https://m.media-amazon.com/images/I/81IKqT5qE9L._AC_UL320_.jpg",
+    "item_name": "Salt Tempura Seaweed"
   }
 ]
