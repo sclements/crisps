@@ -1,5 +1,16 @@
 [
   {
+    "title": "Unusual potato chip hack tested",
+    "url": "https://www.msn.com/en-gb/video/other/unusual-potato-chip-hack-tested/vi-AA2jlTYM",
+    "snippet": "A curious look at an unusual potato chip hack, exploring whether the savory, crunchy result can actually taste good.",
+    "published_at": "2026-12-11T06:30:00Z",
+    "source": "msn.com",
+    "score": 9,
+    "reason": "The article is directly about a potato chip experiment/hack, making it highly relevant to a potato chip news website.",
+    "image_url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jlTYK.img?h=56&q=60&m=6&f=jpg&u=t",
+    "category": "oddities"
+  },
+  {
     "title": "Joyfull Bakery Launches 5 oz Value Size Pouches of Its Protein-Rich Parmesan Thin Crisps",
     "url": "https://newsroom.submitmypressrelease.com/2026/12/09/joyfull-bakery-launches-5-oz-value-size-pouches-of-its-protein-rich-parmesan-thin-crisps_2805386.html",
     "snippet": "Joyfull Bakery launches 5 oz Value Size pouches of its protein-rich Parmesan Thin Crisps in Original, Five Seed and Cheddar, debuting at Winter Fancy Faire 2027.",
@@ -32,6 +43,17 @@
     "category": "health"
   },
   {
+    "title": "Area bakery creates French silk pie with Better Made chocolate-covered potato chips",
+    "url": "https://www.msn.com/en-us/food-and-drink/desserts/area-bakery-creates-french-silk-pie-with-better-made-chocolate-covered-potato-chips/ar-AA2jd9H8",
+    "snippet": "The pie is filled with chunks of Better Made wavy chips coated in Guittard chocolate.",
+    "published_at": "2026-12-09T07:20:05Z",
+    "source": "msn.com",
+    "score": 7,
+    "reason": "The article mentions potato chips and a specific chip brand, which triggers the rule to score 7+; however, because the primary subject is a dessert rather than a direct chip product, it does not reach the 9-10 range.",
+    "image_url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jcKJI.img?w=768&h=488&m=4&q=80",
+    "category": "oddities"
+  },
+  {
     "title": "China Falls for Oh! Gamja, Saeukkang Breaks Into the U.S. ... K-Snack Exports Set a New Record - 매일경제",
     "url": "https://www.mk.co.kr/en/economy/12230011",
     "snippet": "South Korean snack exports are likely to set a record this year. Overseas sales, once reliant on Choco Pie, have expanded to potato chips, Pepero, Saeukkang and biscuits. Distribution is also moving b..",
@@ -61,6 +83,17 @@
     "score": 9,
     "reason": "The article is about a brand collaboration between two potato chip companies (Better Made and Achatz) to create a new product utilizing potato chips.",
     "category": "new_flavors"
+  },
+  {
+    "title": "Doritos Launched A Protein Version Of A Fan-Favorite Flavor—Here’s How It Compares To The OG Recipe - Delish",
+    "url": "https://www.delish.com/food-news/a74631688/doritos-protein-spicy-sweet-chili-review/",
+    "snippet": "Here’s my opinion as a devoted member of the purple bag fan club.",
+    "published_at": "2026-12-08T12:00:03Z",
+    "source": "Delish",
+    "score": 8,
+    "reason": "The article is about a new protein version of Doritos. Since Doritos are tortilla chips, this falls into the 7-8 score range for closely related snack foods like tortilla chips or protein chips.",
+    "image_url": "https://hips.hearstapps.com/hmg-prod/images/9e6d72ac-d85f-43ba-8161-e0d14f496e5e.png?crop=0.69xw:0.69xh;0.137xw,0.159xh&resize=1200:*",
+    "category": "reviews"
   },
   {
     "title": "Hong Kong’s Do Did Dust Food Turns Soy Milk Byproduct into High-Fibre Chips - Green Queen Media",

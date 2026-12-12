@@ -103,5 +103,21 @@
     "event_url": "USDA Cache",
     "image_url": "https://m.media-amazon.com/images/I/81IKqT5qE9L._AC_UL320_.jpg",
     "item_name": "Salt Tempura Seaweed"
+  },
+  {
+    "date": "2026-12-13",
+    "description": "Today's pick is Yellow Croaker Fish, drawn from the culinary traditions of Angola.",
+    "event_name": "Culinary traditions (Angola)",
+    "event_url": "USDA",
+    "image_url": "https://m.media-amazon.com/images/I/71qnp4lFU7L._AC_UL320_.jpg",
+    "item_name": "Yellow Croaker Fish"
+  },
+  {
+    "date": "2026-12-14",
+    "description": "Today's pick is Spicy Curry, drawn from the culinary traditions of India.",
+    "event_name": "Culinary traditions (India)",
+    "event_url": "USDA Cache",
+    "image_url": "https://m.media-amazon.com/images/I/81ZkMdZDWcL._AC_UL320_.jpg",
+    "item_name": "Spicy Curry"
   }
 ]
