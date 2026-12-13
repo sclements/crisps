@@ -119,5 +119,13 @@
     "event_url": "USDA Cache",
     "image_url": "https://m.media-amazon.com/images/I/81ZkMdZDWcL._AC_UL320_.jpg",
     "item_name": "Spicy Curry"
+  },
+  {
+    "date": "2026-12-15",
+    "description": "Today's pick is Herb Roasted Turkey Black Garlic, drawn from the culinary traditions of Cuba.",
+    "event_name": "Culinary traditions (Cuba)",
+    "event_url": "USDA Cache",
+    "image_url": "https://groceries.morrisons.com/images-v3/4b85987b-1398-4173-a0c1-3546047c9d74/58803f3c-e820-40bc-b6b6-56042b2cdb09/300x300.jpg",
+    "item_name": "Herb Roasted Turkey Black Garlic"
   }
 ]
