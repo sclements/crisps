@@ -127,5 +127,13 @@
     "event_url": "USDA Cache",
     "image_url": "https://groceries.morrisons.com/images-v3/4b85987b-1398-4173-a0c1-3546047c9d74/58803f3c-e820-40bc-b6b6-56042b2cdb09/300x300.jpg",
     "item_name": "Herb Roasted Turkey Black Garlic"
+  },
+  {
+    "date": "2026-12-16",
+    "description": "Today's pick is Irish Blue Cheese, drawn from the culinary traditions of Ireland.",
+    "event_name": "Culinary traditions (Ireland)",
+    "event_url": "USDA",
+    "image_url": "https://m.media-amazon.com/images/I/61VQ3hBEaSL._AC_UL320_.jpg",
+    "item_name": "Irish Blue Cheese"
   }
 ]
