@@ -1,5 +1,27 @@
 [
   {
+    "title": "CHIPSY ON THE GO Redesign Brings Consistency to Snack Packaging - Vending Market Watch",
+    "url": "https://www.vendingmarketwatch.com/products/product/55425225/chipsy-on-the-go-redesign-brings-consistency-to-snack-packaging",
+    "snippet": "Akim Melnik Design Studio redesigned YOYO FOODS’ CHIPSY ON THE GO snack packaging with consistent branding and flavor-specific colors and ingredient illustrations.",
+    "published_at": "2026-12-15T14:45:33Z",
+    "source": "Vending Market Watch",
+    "score": 9,
+    "reason": "The article is about the packaging redesign of a chip brand ('CHIPSY ON THE GO'), which falls under direct brand news for the chip industry.",
+    "image_url": "https://img.vendingmarketwatch.com/files/base/cygnus/vmw/image/2026/12/6b214fa3385480cb190ef54d-1.png?auto=format,compress&fit=fill&fill=blur&w=1200&h=630",
+    "category": "business"
+  },
+  {
+    "title": "Bibigo seaweed snacks ride US health trend as sales jump 30%",
+    "url": "https://biz.heraldcorp.com/article/10969730",
+    "snippet": "CJ CheilJedang is stepping up its US market push by positioning seaweed as a healthy alternative to potato chips, the company said Tuesday. A Bibigo seaweed dig",
+    "published_at": "2026-12-15T10:56:00Z",
+    "source": "Herald Business",
+    "score": 7,
+    "reason": "The snippet explicitly mentions positioning the product as a healthy alternative to potato chips, which triggers the rule to score 7+ when 'chips' is mentioned in a food context.",
+    "image_url": "https://wimg.heraldcorp.com/news/cms/2026/12/15/news-p.v1.20261215.8fc0099cf9ea4759b79ab7e17dee1f41_P1.jpg",
+    "category": "business"
+  },
+  {
     "title": "Pennsylvania's Snack Factory Tour Lets Visitors Watch Chips Being Made And Taste Them Warm - https://www.islands.com/",
     "url": "https://www.islands.com/2339202/herrs-snack-factory-tour-nottingham-pennsylvania-visitors-watch-chips-made-taste-warm/",
     "snippet": "Herr's Snack Factory in Nottingham, Pennsylvania, invites visitors on a tour to watch potato chips and other snacks being made, with fresh samples at the end.",
@@ -416,6 +438,17 @@
     "reason": "The article is directly about new flavor releases for potato chips, which is the primary subject of the website.",
     "image_url": "https://wimg.heraldcorp.com/news/cms/2026/11/18/news-p.v1.20261118.2bd2d36e49214f7295e6dc5268b3564d_P1.png",
     "category": "new_flavors"
+  },
+  {
+    "title": "Why smoky bacon crisps threaten to reignite rows over EU rules - BBC",
+    "url": "https://www.bbc.com/news/articles/cm1dwwqrr1kvo",
+    "snippet": "",
+    "published_at": "2026-11-06T08:00:00Z",
+    "source": "BBC",
+    "score": 9,
+    "reason": "The title explicitly mentions 'crisps' in a food context, which triggers the 7+ rule. Since the news is directly about a specific type of chip and the regulatory issues surrounding it, it falls into the highest relevance category.",
+    "image_url": "https://ichef.bbci.co.uk/news/1024/branded_news/67af/live/52b739e0-da04-11f1-84c1-dbcae60402d7.jpg",
+    "category": "business"
   },
   {
     "title": "Walkers Gold introduces four new premium flavours - Scottish Grocer & Convenience Retailer",

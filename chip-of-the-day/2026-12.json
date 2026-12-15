@@ -135,5 +135,13 @@
     "event_url": "USDA",
     "image_url": "https://m.media-amazon.com/images/I/61VQ3hBEaSL._AC_UL320_.jpg",
     "item_name": "Irish Blue Cheese"
+  },
+  {
+    "date": "2026-12-17",
+    "description": "Today's pick is Hot Spicy Sausage, drawn from the culinary traditions of Algeria.",
+    "event_name": "Culinary traditions (Algeria)",
+    "event_url": "USDA Cache",
+    "image_url": "https://m.media-amazon.com/images/I/61jfTQ368BL._AC_UL320_.jpg",
+    "item_name": "Hot Spicy Sausage"
   }
 ]
