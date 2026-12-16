@@ -143,5 +143,13 @@
     "event_url": "USDA Cache",
     "image_url": "https://m.media-amazon.com/images/I/61jfTQ368BL._AC_UL320_.jpg",
     "item_name": "Hot Spicy Sausage"
+  },
+  {
+    "date": "2026-12-18",
+    "description": "Today is fish and chips on a Friday. These Sea Salt Malt Vinegar chips honor the traditional seasoning used to top fish.",
+    "event_name": "Fish and chips on a Friday",
+    "event_url": "https://en.wikipedia.org/wiki/Fish_and_chips",
+    "image_url": "https://www.utzsnacks.com/cdn/shop/files/00708163118326_1_4cb84e39-91a4-4502-96d2-6f4e68faeb29.jpg?v=1755612801&width=2200",
+    "item_name": "Sea Salt Malt Vinegar"
   }
 ]
