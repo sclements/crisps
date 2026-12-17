@@ -151,5 +151,13 @@
     "event_url": "https://en.wikipedia.org/wiki/Fish_and_chips",
     "image_url": "https://www.utzsnacks.com/cdn/shop/files/00708163118326_1_4cb84e39-91a4-4502-96d2-6f4e68faeb29.jpg?v=1755612801&width=2200",
     "item_name": "Sea Salt Malt Vinegar"
+  },
+  {
+    "date": "2026-12-19",
+    "description": "Today's pick is Sour Cream Onion, drawn from the culinary traditions of Hungary.",
+    "event_name": "Culinary traditions (Hungary)",
+    "event_url": "USDA",
+    "image_url": "https://m.media-amazon.com/images/I/712BbGtOmNL._AC_UL320_.jpg",
+    "item_name": "Sour Cream Onion"
   }
 ]

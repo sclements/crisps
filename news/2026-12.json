@@ -1,5 +1,27 @@
 [
   {
+    "title": "Sterzing’s adds beef sticks to snack lineup | Daily Gate City - Keokuk, Iowa - Daily Gate City",
+    "url": "https://www.mississippivalleypublishing.com/daily_gate/sterzing-s-adds-beef-sticks-to-snack-lineup/article_be5f4eef-be14-4860-8cdd-1a1d1476df74.html",
+    "snippet": "A small-batch potato chip made in Burlington since 1933 is now sold in 17 states. The Sterzing Food Company also this year introduced beef sticks to its lineup of snacks.",
+    "published_at": "2026-12-17T06:00:00Z",
+    "source": "Daily Gate City",
+    "score": 8,
+    "reason": "The article is about brand news for a potato chip manufacturer (Sterzing's). While the new product is beef sticks, the context is the expansion of a known chip brand, which triggers the 7+ score rule.",
+    "image_url": "https://bloximages.chicago2.vip.townnews.com/mississippivalleypublishing.com/content/tncms/assets/v3/editorial/5/9d/59d0ff57-2126-4696-88b4-8de212ee71fa/6b21a39848883.image.jpg?crop=413%2C413%2C154%2C201&resize=200%2C200&order=crop%2Cresize",
+    "category": "business"
+  },
+  {
+    "title": "Mum accidentally created 'Scouse flavour' crisp",
+    "url": "https://www.msn.com/en-gb/news/other/mum-accidentally-created-scouse-flavour-crisp/ar-AA2jHHKY",
+    "snippet": "Lydia Houghton said she is 'on cloud nine' ...",
+    "published_at": "2026-12-16T09:00:00Z",
+    "source": "msn.com",
+    "score": 10,
+    "reason": "The article is directly about the creation of a new flavor of crisps, which falls into the highest relevance category for a chip news website.",
+    "image_url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jHFtS.img?w=768&h=576&m=4&q=79",
+    "category": "oddities"
+  },
+  {
     "title": "CHIPSY ON THE GO Redesign Brings Consistency to Snack Packaging - Vending Market Watch",
     "url": "https://www.vendingmarketwatch.com/products/product/55425225/chipsy-on-the-go-redesign-brings-consistency-to-snack-packaging",
     "snippet": "Akim Melnik Design Studio redesigned YOYO FOODS’ CHIPSY ON THE GO snack packaging with consistent branding and flavor-specific colors and ingredient illustrations.",
@@ -440,6 +462,17 @@
     "category": "oddities"
   },
   {
+    "title": "Walkers brutally mocked over bizarre new crisp flavour - 'This made me laugh!' - AOL.ca",
+    "url": "https://www.aol.ca/articles/walkers-brutally-mocked-over-bizarre-104500000.html",
+    "snippet": "",
+    "published_at": "2026-11-24T08:00:00Z",
+    "source": "AOL.ca",
+    "score": 10,
+    "reason": "The article is directly about a new flavor launch from Walkers, a major potato chip brand, making it highly relevant to a chip-focused website.",
+    "image_url": "https://hermes.media.transform.aol.com/eb8336b758e5b126a41c416908bad01f7a1f74e8/w_1200,c_scale,f_auto,q_auto/https://hermes.media.static.aol.com/media/2026/11/24/a97a38eb-9cd6-34d5-9c54-0dd54417f363/9dc28893-971c-4b62-b776-a920deecdbbc.jpg",
+    "category": "new_flavors"
+  },
+  {
     "title": "Potato chips get a flavor makeover, from yellow cheese to Cheongyang truffle - 헤럴드경제",
     "url": "https://mbiz.heraldcorp.com/article/10940912",
     "snippet": "",
@@ -460,6 +493,16 @@
     "reason": "The title explicitly mentions 'crisps' in a food context, which triggers the 7+ rule. Since the news is directly about a specific type of chip and the regulatory issues surrounding it, it falls into the highest relevance category.",
     "image_url": "https://ichef.bbci.co.uk/news/1024/branded_news/67af/live/52b739e0-da04-11f1-84c1-dbcae60402d7.jpg",
     "category": "business"
+  },
+  {
+    "title": "Kraft announces sweet, spicy limited-edition flavors for the holiday season - KGW",
+    "url": "https://www.kgw.com/article/news/nation-world/kraft-mac-cheese-cinnamon-roll-chili-crisp/507-266c1fe1-945d-4268-8e3e-1b509f97a8b4",
+    "snippet": "",
+    "published_at": "2026-11-02T08:00:00Z",
+    "source": "KGW",
+    "score": 7,
+    "reason": "Kraft is a major snack brand, and the announcement of new limited-edition flavors is relevant to snack industry business. While the title doesn't explicitly mention chips, the flavor profile (sweet and spicy) is highly characteristic of the snack/chip category.",
+    "category": "new_flavors"
   },
   {
     "title": "Walkers Gold introduces four new premium flavours - Scottish Grocer & Convenience Retailer",
