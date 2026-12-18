@@ -159,5 +159,13 @@
     "event_url": "USDA",
     "image_url": "https://m.media-amazon.com/images/I/712BbGtOmNL._AC_UL320_.jpg",
     "item_name": "Sour Cream Onion"
+  },
+  {
+    "date": "2026-12-20",
+    "description": "Today's pick is Mature Irish Cheese Onion, drawn from the culinary traditions of Ireland.",
+    "event_name": "Culinary traditions (Ireland)",
+    "event_url": "USDA Cache",
+    "image_url": "https://m.media-amazon.com/images/I/41tT-EZ+UEL._AC_UL320_.jpg",
+    "item_name": "Mature Irish Cheese Onion"
   }
 ]
