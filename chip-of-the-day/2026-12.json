@@ -167,5 +167,16 @@
     "event_url": "USDA Cache",
     "image_url": "https://m.media-amazon.com/images/I/41tT-EZ+UEL._AC_UL320_.jpg",
     "item_name": "Mature Irish Cheese Onion"
+  },
+  {
+    "audience_countries": [
+      "United States"
+    ],
+    "date": "2026-12-21",
+    "description": "Celebrating the birth of comedian Ray Romano on this day. These savory, cheese-infused chips capture a sharp and delicious Romano flavor.",
+    "event_name": "Ray Romano born (1957) (United States)",
+    "event_url": "https://en.wikipedia.org/wiki/Ray_Romano",
+    "image_url": "https://i5.walmartimages.com/seo/Specially-Selected-Melting-Romano-Cheese-Crisps-4-5-oz-2-Pack_1637b51c-f029-40e1-a79a-67b963e0c70d.4eab04b2042579fb5303a38da0f2d613.jpeg",
+    "item_name": "Romano"
   }
 ]
