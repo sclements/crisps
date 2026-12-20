@@ -1,5 +1,27 @@
 [
   {
+    "title": "Not All Crunchy Taco Shells Are Created Equal: 9 Brands Ranked Worst To Best",
+    "url": "https://www.thetakeout.com/2346838/crunchy-taco-shells-brands-ranked-worst-best/",
+    "snippet": "I ranked nine popular crunchy taco shell brands available on store shelves. Read on to learn the worst and best of the bunch for your next taco night.",
+    "published_at": "2026-12-20T14:41:00Z",
+    "source": "The Takeout",
+    "score": 7,
+    "reason": "The article is about taco shells, which are a type of tortilla chip, falling into the 7-8 score category for closely related snack foods.",
+    "image_url": "https://www.thetakeout.com/img/gallery/not-all-crunchy-taco-shells-are-created-equal-9-brands-ranked-worst-to-best/l-intro-1797354002.jpg",
+    "category": "reviews"
+  },
+  {
+    "title": "Deeside snack maker Calbee signs deal to take its crisps across Europe - Deeside.com",
+    "url": "https://www.deeside.com/deeside-snack-maker-calbee-signs-deal-to-take-its-crisps-across-europe/",
+    "snippet": "The Japanese-owned firm, which makes crisps and snacks on Deeside, has signed its first European partnership with Asia Express Food.",
+    "published_at": "2026-12-19T22:41:55Z",
+    "source": "Deeside.com",
+    "score": 9,
+    "reason": "The article is direct brand news concerning a known chip manufacturer (Calbee) and the expansion of its crisps into new markets.",
+    "image_url": "https://www.deeside.com/wp-content/uploads/2018/10/BJP_Calbee_Large_2ndJune15_138-640x360.jpg",
+    "category": "business"
+  },
+  {
     "title": "The Unraveling of a Junk Food Giant - Bloomberg.com",
     "url": "https://www.bloomberg.com/news/features/2026-12-18/pepsico-ceo-ramon-laguarta-reckons-with-a-yearslong-strategic-crisis",
     "snippet": "PepsiCo can’t figure out the future of snacks, and CEO Ramon Laguarta has anxious investors, baffled employees and a wife who keeps showing up to meetings.",
@@ -555,6 +577,17 @@
     "source": "WWLP",
     "score": 10,
     "reason": "The article is directly about new potato chip flavors from a major brand (Lay's), which falls into the highest relevance category.",
+    "category": "new_flavors"
+  },
+  {
+    "title": "Lays announces wild new potato chip flavors to hit shelves this fall — including some surprising sweet treats - AOL.ca",
+    "url": "https://www.aol.ca/articles/lays-announces-wild-potato-chip-145210000.html",
+    "snippet": "",
+    "published_at": "2026-10-20T07:00:00Z",
+    "source": "AOL.ca",
+    "score": 10,
+    "reason": "The article is directly about new flavors from a major potato chip brand (Lays), making it highly relevant to a chip-focused website.",
+    "image_url": "https://hermes.media.static.aol.com/media/2026/10/20/657b44de-73b4-3ef9-bea2-053a7354add9/17779327-6f10-428f-b7ba-ac99a2747509.jpg",
     "category": "new_flavors"
   },
   {
