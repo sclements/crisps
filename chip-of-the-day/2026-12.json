@@ -186,5 +186,13 @@
     "event_url": "USDA Cache",
     "image_url": "https://m.media-amazon.com/images/I/81Dwh-5bN-L._AC_UL320_.jpg",
     "item_name": "Falafel Wheat"
+  },
+  {
+    "date": "2026-12-23",
+    "description": "Today's pick is Chilli Lemon, drawn from the culinary traditions of Morocco.",
+    "event_name": "Culinary traditions (Morocco)",
+    "event_url": "USDA",
+    "image_url": "https://groceries.morrisons.com/images-v3/4b85987b-1398-4173-a0c1-3546047c9d74/69e1e8e2-457d-4240-b959-d61fa5eabcd3/300x300.jpg",
+    "item_name": "Chilli Lemon"
   }
 ]

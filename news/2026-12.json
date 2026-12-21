@@ -1,5 +1,16 @@
 [
   {
+    "title": "The 24 days of festive NPD: 2026's most exciting Christmas innovations",
+    "url": "https://www.thegrocer.co.uk/analysis-and-features/the-24-days-of-festive-npd-2026s-most-exciting-christmas-innovations/727108.article",
+    "snippet": "Festive booze, cheese, centrepieces and sarnies abound, with the flavour of gingerbread appearing in chocolate reindeer, Pepsi... and Doritos",
+    "published_at": "2026-12-21T00:00:00Z",
+    "source": "The Grocer",
+    "score": 9,
+    "reason": "The article discusses new product development (NPD) for Doritos, which is a major chip brand. Since it's about new flavors for a specific chip brand, it qualifies for the highest relevance tier.",
+    "image_url": "https://dmrqkbkq8el9i.cloudfront.net/Pictures/1024x536/4/8/2/414482_adventcalendargettyimages2248744255_608812.jpg",
+    "category": "new_flavors"
+  },
+  {
     "title": "Not All Crunchy Taco Shells Are Created Equal: 9 Brands Ranked Worst To Best",
     "url": "https://www.thetakeout.com/2346838/crunchy-taco-shells-brands-ranked-worst-best/",
     "snippet": "I ranked nine popular crunchy taco shell brands available on store shelves. Read on to learn the worst and best of the bunch for your next taco night.",
@@ -547,6 +558,17 @@
     "reason": "The title explicitly mentions 'crisps' in a food context, which triggers the 7+ rule. Since the news is directly about a specific type of chip and the regulatory issues surrounding it, it falls into the highest relevance category.",
     "image_url": "https://ichef.bbci.co.uk/news/1024/branded_news/67af/live/52b739e0-da04-11f1-84c1-dbcae60402d7.jpg",
     "category": "business"
+  },
+  {
+    "title": "The Absolute Best Ruffles Potato Chips Are Tangy And Delicious - AOL.co.uk",
+    "url": "https://www.aol.co.uk/articles/absolute-best-ruffles-potato-chips-122500000.html",
+    "snippet": "",
+    "published_at": "2026-11-05T08:00:00Z",
+    "source": "AOL.co.uk",
+    "score": 10,
+    "reason": "The article is a direct review of a specific potato chip brand (Ruffles), which falls into the highest relevance category.",
+    "image_url": "https://hermes.media.static.aol.com/media/2026/11/05/3b07c5ff-c62d-37a8-b11a-787f920bae80/1eac5f69-c648-4e4e-acec-b36918fc13df.jpg",
+    "category": "reviews"
   },
   {
     "title": "Kraft announces sweet, spicy limited-edition flavors for the holiday season - KGW",
