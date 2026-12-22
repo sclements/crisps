@@ -194,5 +194,16 @@
     "event_url": "USDA",
     "image_url": "https://groceries.morrisons.com/images-v3/4b85987b-1398-4173-a0c1-3546047c9d74/69e1e8e2-457d-4240-b959-d61fa5eabcd3/300x300.jpg",
     "item_name": "Chilli Lemon"
+  },
+  {
+    "audience_countries": [
+      "Italian Americans"
+    ],
+    "date": "2026-12-24",
+    "description": "Today is the Feast of the Seven Fishes, a meal that may include eels. These Eel chips celebrate this tradition.",
+    "event_name": "Feast of the Seven Fishes (Italian Americans)",
+    "event_url": "https://en.wikipedia.org/wiki/December_24",
+    "image_url": "https://images.openfoodfacts.org/images/products/489/229/420/1692/front_en.3.400.jpg",
+    "item_name": "Eel"
   }
 ]

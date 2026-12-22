@@ -1,5 +1,59 @@
 [
   {
+    "title": "Utz Brands Introduces On The Border Simply Select Tortilla Chips Made from Organic Corn Flour - PotatoPro",
+    "url": "https://www.potatopro.com/news/2026/utz-brands-introduces-border-simply-select-tortilla-chips-made-organic-corn-flour",
+    "snippet": "",
+    "published_at": "2026-12-22T16:22:33Z",
+    "source": "PotatoPro",
+    "score": 8,
+    "reason": "The article is about a new product launch (tortilla chips) from a major snack brand (Utz), which falls into the 7-8 category for closely related snack foods and industry news.",
+    "image_url": "https://media.potatopro.com/utz-brands-on-the-border-simply-select-launch-1200.jpg",
+    "category": "new_flavors"
+  },
+  {
+    "title": "Europe Snacks Acquires TBM Snacks to Expand into the Polish Snack Market - PotatoPro",
+    "url": "https://www.potatopro.com/news/2026/europe-snacks-acquires-tbm-snacks-expand-polish-snack-market",
+    "snippet": "",
+    "published_at": "2026-12-22T16:08:04Z",
+    "source": "PotatoPro",
+    "score": 7,
+    "reason": "The article describes a snack industry acquisition, which falls into the 7-8 category for snack industry business and company acquisitions.",
+    "image_url": "https://media.potatopro.com/europe-snacks-acquires-tbm-snacks-1200.jpg",
+    "category": "business"
+  },
+  {
+    "title": "Novo Nutrition teases a sports spin-off of its protein chips - Stack3d",
+    "url": "https://www.stack3d.com/2026/12/novo-nutrition-teases-sports-nutrition-protein-chips/",
+    "snippet": "Novo Nutrition hints at three flavors for a sports nutrition spin-off of its protein chips ahead of a new UK retail listing next week.",
+    "published_at": "2026-12-22T13:03:00Z",
+    "source": "Stack3d",
+    "score": 8,
+    "reason": "The article is specifically about the launch of protein chips, which is categorized in the 7-8 range as a closely related chip-style snack.",
+    "image_url": "https://www.stack3d.com/wp-content/uploads/2026/12/novo-nutrition-teases-higher-protein-chips.jpg",
+    "category": "new_flavors"
+  },
+  {
+    "title": "Discontinued Frito-Lay Chips That Deserve A Comeback",
+    "url": "https://www.msn.com/en-us/food-and-drink/beverages/discontinued-frito-lay-chips-that-deserve-a-comeback/ss-AA2k581p",
+    "snippet": "Frito-Lay chips have been around for a long time and many flavors have come and gone. These are the discontinued chip flavors that deserve a comeback.",
+    "published_at": "2026-12-21T16:05:00Z",
+    "source": "msn.com",
+    "score": 10,
+    "reason": "The article is directly about chip flavors and brands (Frito-Lay), which falls into the highest relevance category.",
+    "category": "reviews"
+  },
+  {
+    "title": "Trader Joe's ghost pepper potato chips review",
+    "url": "https://www.msn.com/en-us/food-and-drink/general/trader-joe-s-ghost-pepper-potato-chips-review/vi-AA2k4tYh",
+    "snippet": "Notorious B.O.B reviews Ghost Pepper Potato Chips from Trader Joe's and checks the crunch, flavor, and heat. He compares the spice level to ghost pepper flakes and says how the chips taste overall.",
+    "published_at": "2026-12-21T09:57:45Z",
+    "source": "msn.com",
+    "score": 10,
+    "reason": "The article is a direct review of a specific potato chip product, which falls into the highest relevance category.",
+    "image_url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2k44Qr.img?w=100&h=56&q=60&m=6&f=jpg&u=t",
+    "category": "reviews"
+  },
+  {
     "title": "The 24 days of festive NPD: 2026's most exciting Christmas innovations",
     "url": "https://www.thegrocer.co.uk/analysis-and-features/the-24-days-of-festive-npd-2026s-most-exciting-christmas-innovations/727108.article",
     "snippet": "Festive booze, cheese, centrepieces and sarnies abound, with the flavour of gingerbread appearing in chocolate reindeer, Pepsi... and Doritos",
@@ -64,6 +118,17 @@
     "reason": "The article is about brand news for a potato chip manufacturer (Sterzing's). While the new product is beef sticks, the context is the expansion of a known chip brand, which triggers the 7+ score rule.",
     "image_url": "https://bloximages.chicago2.vip.townnews.com/mississippivalleypublishing.com/content/tncms/assets/v3/editorial/5/9d/59d0ff57-2126-4696-88b4-8de212ee71fa/6b21a39848883.image.jpg?crop=413%2C413%2C154%2C201&resize=200%2C200&order=crop%2Cresize",
     "category": "business"
+  },
+  {
+    "title": "Mungyeong Yakdol pig transforms into crispy loin chip 'Yakdol Donbasak'",
+    "url": "https://www.msn.com/en-xl/news/other/mungyeong-yakdol-pig-transforms-into-crispy-loin-chip-yakdol-donbasak/ar-AA2jJ6Th",
+    "snippet": "The Yakdol pig, a representative livestock product of Mungyeong, North Gyeongsang Province, has been transformed into a crispy meat chip. The Mungyeong Yakdol Livestock Products Premiumization Council ...",
+    "published_at": "2026-12-16T18:43:42Z",
+    "source": "msn.com",
+    "score": 7,
+    "reason": "The article is about a meat-based 'protein chip,' which falls into the 7-8 category for closely related snack foods (protein chips) and satisfies the rule to score 7+ when 'chip' is used in a food context.",
+    "image_url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2jJD8y.img?w=720&h=533&m=4&q=80",
+    "category": "new_flavors"
   },
   {
     "title": "Mum accidentally created 'Scouse flavour' crisp",
