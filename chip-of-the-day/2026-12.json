@@ -205,5 +205,16 @@
     "event_url": "https://en.wikipedia.org/wiki/December_24",
     "image_url": "https://images.openfoodfacts.org/images/products/489/229/420/1692/front_en.3.400.jpg",
     "item_name": "Eel"
+  },
+  {
+    "audience_countries": [
+      "Internationally observed"
+    ],
+    "date": "2026-12-25",
+    "description": "Today is Christmas, a festival commemorating the birth of Jesus. These Cranberry chips honor a staple of the traditional Christmas dinner.",
+    "event_name": "Christmas Day, Christian festival commemorating the birth of Jesus. (Internationally observed)",
+    "event_url": "https://en.wikipedia.org/wiki/December_25",
+    "image_url": "https://images.squarespace-cdn.com/content/v1/57682b63d2b857e786bb1ec7/1652303475426-SWQ3GKPC1W1U9E1EAGYR/cranberry-apple-chips-front-bag.jpg",
+    "item_name": "Cranberry"
   }
 ]
