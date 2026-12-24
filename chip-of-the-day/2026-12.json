@@ -216,5 +216,13 @@
     "event_url": "https://en.wikipedia.org/wiki/December_25",
     "image_url": "https://images.squarespace-cdn.com/content/v1/57682b63d2b857e786bb1ec7/1652303475426-SWQ3GKPC1W1U9E1EAGYR/cranberry-apple-chips-front-bag.jpg",
     "item_name": "Cranberry"
+  },
+  {
+    "date": "2026-12-26",
+    "description": "Today's pick is Beef Liver, drawn from the culinary traditions of Denmark.",
+    "event_name": "Culinary traditions (Denmark)",
+    "event_url": "USDA Cache",
+    "image_url": "https://m.media-amazon.com/images/I/81ihGlUDcsL._AC_UL320_.jpg",
+    "item_name": "Beef Liver"
   }
 ]
