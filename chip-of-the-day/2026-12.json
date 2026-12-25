@@ -224,5 +224,13 @@
     "event_url": "USDA Cache",
     "image_url": "https://m.media-amazon.com/images/I/81ihGlUDcsL._AC_UL320_.jpg",
     "item_name": "Beef Liver"
+  },
+  {
+    "date": "2026-12-27",
+    "description": "Today is Sunday roast. These Roasted Chicken Thyme chips capture the flavors of roast meat and traditional accompaniments.",
+    "event_name": "Sunday roast",
+    "event_url": "https://en.wikipedia.org/wiki/Sunday_roast",
+    "image_url": "https://images.openfoodfacts.org/images/products/500/032/819/7685/front_en.48.400.jpg",
+    "item_name": "Roasted Chicken Thyme"
   }
 ]
