@@ -1,5 +1,27 @@
 [
   {
+    "title": "Two Detroit food icons join forces to create a chocolate-covered potato chip pie",
+    "url": "https://www.msn.com/en-us/news/other/two-detroit-food-icons-join-forces-to-create-a-chocolate-covered-potato-chip-pie/ar-AA2kn0UH",
+    "snippet": "We finally got our hands on this hard-to-get limited-edition holiday dessert and gave it a try.",
+    "published_at": "2026-12-26T13:47:46Z",
+    "source": "mlive",
+    "score": 8,
+    "reason": "The title mentions 'potato chip' in a food context, which triggers the mandatory 7+ score. While it is a dessert, it is centered around the use of potato chips.",
+    "image_url": "https://www.mlive.com/resizer/v2/AQ76XAPXCJGM7C5NCBG3LLCINI.jpeg?auth=fcb36f8f866a5890f838634268cdf849c35b79944cb7dfc66fced317d494e903&width=1280&smart=true",
+    "category": "reviews"
+  },
+  {
+    "title": "Assam: Dibrugarh farmer turns to PepsiCo potato cultivation - The Sentinel - of this Land, for its People",
+    "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/assam-dibrugarh-farmer-turns-to-pepsico-potato-cultivation",
+    "snippet": "A CORRESPONDENTDIBRUGARH:&nbsp;Challenging the conventional perception that agriculture offers limited financial returns, progressive farmer Durlabh Gogoi of Na",
+    "published_at": "2026-12-26T05:40:00Z",
+    "source": "The Sentinel - of this Land, for its People",
+    "score": 7,
+    "reason": "The article discusses potato cultivation for PepsiCo, a major snack brand/maker. According to the rubric, news about snack industry business or chip brands falls into the 7-8 range.",
+    "image_url": "https://media.assettype.com/sentinelassam-english%2F2026-12-26%2Fsxnn54ni%2FDibrugarh-Farmer.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+    "category": "business"
+  },
+  {
     "title": "Utz Brands Introduces On The Border Simply Select Tortilla Chips Made from Organic Corn Flour - PotatoPro",
     "url": "https://www.potatopro.com/news/2026/utz-brands-introduces-border-simply-select-tortilla-chips-made-organic-corn-flour",
     "snippet": "",

@@ -232,5 +232,16 @@
     "event_url": "https://en.wikipedia.org/wiki/Sunday_roast",
     "image_url": "https://images.openfoodfacts.org/images/products/500/032/819/7685/front_en.48.400.jpg",
     "item_name": "Roasted Chicken Thyme"
+  },
+  {
+    "audience_countries": [
+      "United States"
+    ],
+    "date": "2026-12-28",
+    "description": "The Teenage Mutant Ninja Turtles first appeared on television today. These Pizza chips celebrate a turtle's obsession with experimenting with various toppings.",
+    "event_name": "Teenage Mutant Ninja Turtles first shown on television (1987) (United States)",
+    "event_url": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(1987_TV_series)",
+    "image_url": "https://m.media-amazon.com/images/I/71zs7qjKjeL.jpg",
+    "item_name": "Pizza"
   }
 ]
