@@ -243,5 +243,17 @@
     "event_url": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(1987_TV_series)",
     "image_url": "https://m.media-amazon.com/images/I/71zs7qjKjeL.jpg",
     "item_name": "Pizza"
+  },
+  {
+    "audience_countries": [
+      "Texas",
+      "United States"
+    ],
+    "date": "2026-12-29",
+    "description": "Texas became a state on this day. These Smokehouse Barbecue chips celebrate the unique preparation methods of Texan cuisine.",
+    "event_name": "Texas becomes a state (1845) (Texas, United States)",
+    "event_url": "https://en.wikipedia.org/wiki/Texas",
+    "image_url": "https://prod-spinneys-cdn-new.azureedge.net/media/cache/17/b5/17b5671066eb5b27eb7fdba642477a25.jpg",
+    "item_name": "Smokehouse Barbecue"
   }
 ]
