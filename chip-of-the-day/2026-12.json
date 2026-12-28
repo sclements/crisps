@@ -255,5 +255,16 @@
     "event_url": "https://en.wikipedia.org/wiki/Texas",
     "image_url": "https://prod-spinneys-cdn-new.azureedge.net/media/cache/17/b5/17b5671066eb5b27eb7fdba642477a25.jpg",
     "item_name": "Smokehouse Barbecue"
+  },
+  {
+    "audience_countries": [
+      "United States"
+    ],
+    "date": "2026-12-30",
+    "description": "Celebrating National Bacon Day! Our Creamy Bacon chips capture the rich, smoky essence of this savory staple.",
+    "event_name": "National Bacon Day (United States)",
+    "event_url": "https://www.kristv.com/news/national-news/happy-national-bacon-day-how-do-you-like-your-bacon",
+    "image_url": "https://www.instacart.com/image-server/600x/www.instacart.com/assets/domains/product-image/file/large_2f90453c-5e27-4cc9-aa4c-1909f4cf0f52.png",
+    "item_name": "Creamy Bacon"
   }
 ]

@@ -1,5 +1,36 @@
 [
   {
+    "title": "Doritos teases Star Wars chips for Ryan Gosling's starfighter",
+    "url": "https://www.msn.com/en-us/news/other/doritos-teases-star-wars-chips-for-ryan-goslings-starfighter/ar-AA2kubaX",
+    "snippet": "Doritos says that \"the galaxy won't see this one coming.\" There's no flavor yet, but we know which movie it's for, and we've got a few ideas about what's in the bag.",
+    "published_at": "2026-12-28T16:40:35Z",
+    "source": "Pirates & Princesses",
+    "score": 10,
+    "reason": "The article is directly about a new product teaser from a major chip brand (Doritos), falling into the highest relevance category for brand news and new flavors.",
+    "category": "new_flavors"
+  },
+  {
+    "title": "44.5 crore milk orders, 16.5 crore chips packs: What India couldn't stop buying on Zepto - Storyboard18",
+    "url": "https://www.storyboard18.com/photos/trending/44-5-crore-milk-orders-16-5-crore-chips-packs-what-india-couldnt-stop-buying-on-zepto-117651.htm",
+    "snippet": "Milk, chips, curd and tomatoes topped Zepto's most-ordered items in 2026. Here's a look at what India's shopping habits reveal through Zepto Unpacked.",
+    "published_at": "2026-12-28T13:01:02Z",
+    "source": "Storyboard18",
+    "score": 7,
+    "reason": "The title and snippet explicitly mention 'chips packs' as one of the top-selling items, which triggers the rule to score 7 or higher. While it is a general retail report, it falls into the category of snack industry business news.",
+    "image_url": "https://images.storyboard18.com/storyboard18/2026/12/Visuals-Page-2026-12-28T164243.644-2026-12-bfcb3c63a743a993fb8ebbb67465a08f-1019x573.jpg",
+    "category": "business"
+  },
+  {
+    "title": "Cheongyang Pepper Honey Butter Chips Sell 2 Million Bags in One Month - 매일경제",
+    "url": "https://www.mk.co.kr/en/business/12244363",
+    "snippet": "Haitai Confectionery & Foods sold more than 2 million bags of its new Honey Butter Chips made with Cheongyang peppers in just one month. The company is increasing production and considering overse..",
+    "published_at": "2026-12-28T08:33:50Z",
+    "source": "매일경제",
+    "score": 10,
+    "reason": "The article is directly about a specific new potato chip flavor and brand news, which falls into the highest relevance category.",
+    "category": "business"
+  },
+  {
     "title": "Two Detroit food icons join forces to create a chocolate-covered potato chip pie",
     "url": "https://www.msn.com/en-us/news/other/two-detroit-food-icons-join-forces-to-create-a-chocolate-covered-potato-chip-pie/ar-AA2kn0UH",
     "snippet": "We finally got our hands on this hard-to-get limited-edition holiday dessert and gave it a try.",
