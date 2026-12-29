@@ -1,5 +1,26 @@
 [
   {
+    "title": "11 Hidden Treasures in Dollar Tree's Snack Section This Winter (We're Obsessing Over #6) - FinanceBuzz",
+    "url": "https://financebuzz.com/news/treasures-in-dollar-tree-snack-section",
+    "snippet": "Grab name-brand chips, cookies, and crackers at Dollar Tree, where buttery shortbread, crunchy pea crisps, and sharp white cheddar squares hide in plain sight.",
+    "published_at": "2026-12-29T14:05:00Z",
+    "source": "FinanceBuzz",
+    "score": 7,
+    "reason": "The snippet mentions 'name-brand chips' and 'pea crisps', which triggers the rule to score 7+; however, because the article is a general snack listicle that also includes cookies and crackers, it does not meet the 9-10 threshold of being directly and exclusively about chips.",
+    "image_url": "https://cdn.financebuzz.com/images/2026/12/24/copied_dollar_tree_template_2_make_a_copy_47.png",
+    "category": "reviews"
+  },
+  {
+    "title": "Walkers crisps flavour collab with KFC leaks online",
+    "url": "https://www.worcesternews.co.uk/news/26851193.walkers-crisps-flavour-collab-kfc-leaks-online/",
+    "snippet": "A new Walkers crisps flavour featuring KFC gravy has been leaked online, but its release has not been confirmed. Images shared on social media on December 22 claimed the snack company would release ...",
+    "published_at": "2026-12-29T02:57:00Z",
+    "score": 10,
+    "reason": "The article is directly about a new flavor leak for a major potato chip brand (Walkers), which falls under the highest relevance category.",
+    "image_url": "https://www.worcesternews.co.uk/resources/images/21890593.jpg?type=og-image",
+    "category": "new_flavors"
+  },
+  {
     "title": "Doritos teases Star Wars chips for Ryan Gosling's starfighter",
     "url": "https://www.msn.com/en-us/news/other/doritos-teases-star-wars-chips-for-ryan-goslings-starfighter/ar-AA2kubaX",
     "snippet": "Doritos says that \"the galaxy won't see this one coming.\" There's no flavor yet, but we know which movie it's for, and we've got a few ideas about what's in the bag.",
@@ -269,6 +290,17 @@
     "score": 8,
     "reason": "The article is about a news update regarding Doritos, a major chip brand. Since Doritos are tortilla chips, it falls into the 7-8 category according to the rubric.",
     "image_url": "https://sporked.com/wp-content/uploads/2026/02/doritos-protein-chips.jpg",
+    "category": "new_flavors"
+  },
+  {
+    "title": "Walkers adds 'mind-blowing' new flavour to core range after 12-month search - HamHigh",
+    "url": "https://www.hamhigh.co.uk/news/national/uk-today/26811122.walkers-adds-salt-pepper-chicken-crisps-core-range/",
+    "snippet": "",
+    "published_at": "2026-12-11T08:00:00Z",
+    "source": "HamHigh",
+    "score": 10,
+    "reason": "The article is directly about a new flavor launch from Walkers, a major potato chip brand, which falls under the highest level of relevance.",
+    "image_url": "https://www.hamhigh.co.uk/resources/images/18181280.jpg?type=og-image&xType=0&yType=340",
     "category": "new_flavors"
   },
   {
@@ -761,6 +793,16 @@
     "score": 10,
     "reason": "The article is directly about new potato chip flavors from a major chip brand (Lay's), falling into the highest relevance category.",
     "image_url": "https://s.yimg.com/lo/mysterio/api/5af22c9c7e285fac9e6290c6279e1f56c3f8d4369d583e591dabd43e40c586e7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftcpalm-treasure-coast-newspapers%2F9c233f40ae5516eeb5793b6d839df106.jpg",
+    "category": "new_flavors"
+  },
+  {
+    "title": "Sainsbury's brings back controversial crisp flavour and people are divided - The Mirror",
+    "url": "https://www.mirror.co.uk/lifestyle/food-drink/sainsburys-brings-back-controversial-crisp-37778506",
+    "snippet": "",
+    "published_at": "2026-10-16T07:00:00Z",
+    "source": "The Mirror",
+    "score": 9,
+    "reason": "The article is directly about a new/returning crisp flavor, which falls under the category of direct chip news.",
     "category": "new_flavors"
   },
   {

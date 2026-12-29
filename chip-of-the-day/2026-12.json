@@ -266,5 +266,13 @@
     "event_url": "https://www.kristv.com/news/national-news/happy-national-bacon-day-how-do-you-like-your-bacon",
     "image_url": "https://www.instacart.com/image-server/600x/www.instacart.com/assets/domains/product-image/file/large_2f90453c-5e27-4cc9-aa4c-1909f4cf0f52.png",
     "item_name": "Creamy Bacon"
+  },
+  {
+    "date": "2026-12-31",
+    "description": "Today's pick is Bbq Beef, drawn from the culinary traditions of Ireland.",
+    "event_name": "Culinary traditions (Ireland)",
+    "event_url": "USDA",
+    "image_url": "https://groceries.morrisons.com/images-v3/4b85987b-1398-4173-a0c1-3546047c9d74/a3f779e3-3096-46e1-83c9-2493aa4fddf6/300x300.jpg",
+    "item_name": "Bbq Beef"
   }
 ]
