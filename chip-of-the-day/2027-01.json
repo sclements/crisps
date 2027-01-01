@@ -6,5 +6,21 @@
     "event_url": "USDA",
     "image_url": "https://m.media-amazon.com/images/I/916JEkATyGL._AC_UL320_.jpg",
     "item_name": "Thai Sweet Banana"
+  },
+  {
+    "date": "2027-01-02",
+    "description": "Today's pick is Raw Pumpkin, drawn from the culinary traditions of Austria.",
+    "event_name": "Culinary traditions (Austria)",
+    "event_url": "USDA Cache",
+    "image_url": "https://m.media-amazon.com/images/I/71g-KP+8bwL._AC_UL320_.jpg",
+    "item_name": "Raw Pumpkin"
+  },
+  {
+    "date": "2027-01-03",
+    "description": "Today's pick is Spicy Sweet Seaweed, drawn from the culinary traditions of Japan.",
+    "event_name": "Culinary traditions (Japan)",
+    "event_url": "USDA",
+    "image_url": "https://m.media-amazon.com/images/I/81k46FkZuML._AC_UL320_.jpg",
+    "item_name": "Spicy Sweet Seaweed"
   }
 ]

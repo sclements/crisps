@@ -1,0 +1,56 @@
+[
+  {
+    "title": "This Is What Makes Spanish Potato Chips So Rich In Flavor - AOL.com",
+    "url": "https://www.aol.com/articles/makes-spanish-potato-chips-rich-013500000.html",
+    "snippet": "Spanish potato chips have a good reputation and often a higher price tag to match, and that magic flavor comes down to one simple ingredient.",
+    "published_at": "2027-01-01T01:35:00Z",
+    "source": "AOL.com",
+    "score": 9,
+    "reason": "The article is directly about the flavor and production of potato chips, which falls under the highest relevance category.",
+    "image_url": "https://hermes.media.static.aol.com/media/2027/01/01/bdc68230-1855-3cb6-9e7d-39be15655b4b/6a64c82c-0abf-4bc2-9f04-81c3cedf0fa6.jpg",
+    "category": "oddities"
+  },
+  {
+    "title": "7 lower-calorie chips just as satisfying as your favorites",
+    "url": "https://www.msn.com/en-us/news/other/7-lower-calorie-chips-just-as-satisfying-as-your-favorites/ar-AA2kGC7y",
+    "snippet": "Want a bigger serving size for the same — or even fewer — calories? Try these 7 RD-approved brands.",
+    "published_at": "2026-12-31T16:10:34Z",
+    "source": "Lose It!",
+    "score": 9,
+    "reason": "The article is a review/listicle of specific chip brands, making it directly relevant to the core topic of potato chips and crisps.",
+    "image_url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA2kGtWp.img?w=768&h=432&m=6",
+    "category": "reviews"
+  },
+  {
+    "title": "Gårdschips' new flavour: Camembert & Chili – here's everything we know",
+    "url": "https://metromode.se/en/mat-och-dryck/gardschips-nya-smak-camembert-chili-har-ar-allt-vi-vet/",
+    "snippet": "Swedish crisp maker Gårdschips' new Camembert & Chili flavour is expected in shops in late January. Here is what we know and what to serve with it.",
+    "published_at": "2026-12-31T12:00:00Z",
+    "source": "Metro Mode",
+    "score": 10,
+    "reason": "The article is directly about a new flavor release from a specific chip brand (Gårdschips), which fits the highest relevance category.",
+    "image_url": "https://metromode.se/files/2026/12/gardschips-spelkvall-ost-hero.jpg",
+    "category": "new_flavors"
+  },
+  {
+    "title": "Snack lovers, these Korean chips are hard to resist",
+    "url": "https://www.newsbytesapp.com/news/lifestyle/snack-lovers-you-can-t-miss-these-honey-butter-chips/story",
+    "snippet": "Korean honey butter chips have taken the world by storm with their unique combination of sweet and savory flavors ...",
+    "published_at": "2026-12-31T05:40:49Z",
+    "source": "NewsBytes",
+    "score": 10,
+    "reason": "The article is directly about a specific type of potato chip (honey butter chips), which is the primary subject of the website.",
+    "category": "oddities"
+  },
+  {
+    "title": "Festive crisp flavours reveal what we want from life - The Observer",
+    "url": "https://observer.co.uk/style/food/article/festive-crisp-flavours-reveal-what-we-want-from-life",
+    "snippet": "From pigs in blankets to chocolate chilli tortilla: the Christmas crisp tastes of everything from nostalgia to escapism",
+    "published_at": "2026-12-09T05:00:00Z",
+    "source": "The Observer",
+    "score": 9,
+    "reason": "The article is directly about new seasonal flavors of crisps/chips, falling into the highest category of relevance.",
+    "image_url": "https://cdn.slowdownwiseup.co.uk/media/original_images/e5c3e8b8a7462f06fa84eba3e4cfaf079d8f0881.jpg",
+    "category": "oddities"
+  }
+]
